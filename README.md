@@ -8,6 +8,7 @@ I build responsive, accessible, and conversion-focused digital experiences
 with a practical combination of clean frontend engineering and flexible platforms.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hassaniqbal-jsx)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassan-iqbal-4a2326276/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanjatt208@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=hassaniqbal-jsx&label=Profile%20Views&color=0891b2&style=for-the-badge)](https://github.com/hassaniqbal-jsx)
 
@@ -57,11 +58,24 @@ I care about:
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+## Motion & Interface
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=22&duration=2200&pause=650&color=F472B6&center=true&vCenter=true&width=900&repeat=true&lines=React+%E2%86%92+Framer+Motion+%E2%9C%A8;Vue+%E2%86%92+Fluid+Interactions+%F0%9F%92%AB;Polished+UI+%E2%86%92+Smooth+Transitions+%F0%9F%8C%8A;Responsive+Layouts+%E2%86%92+Beautiful+Motion+%F0%9F%93%B1;UI%2FUX+%E2%86%92+Design+That+Feels+Alive+%F0%9F%8E%A8" alt="Animated motion design slider" />
+
+<div align="center">
+
+![Animated frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,vite&theme=dark)
+&nbsp;
+![Animated backend](https://skillicons.dev/icons?i=nodejs,django,sqlite,git,github,figma&theme=dark)
+
+</div>
 
 ### Design & Development
 
@@ -149,6 +163,7 @@ UI/UX projects, and collaborative product opportunities.
 <div align="center">
 
 [![Email Me](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanjatt208@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassan-iqbal-4a2326276/)
 [![View GitHub](https://img.shields.io/badge/View_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hassaniqbal-jsx)
 
 **Clean code · Responsive design · Meaningful digital experiences**
