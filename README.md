@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Hassan%20Iqbal&fontSize=48&fontAlignY=38&fontColor=FFFFFF&color=0:0891B2,50:2563EB,100:7C3AED&animation=twinkling" alt="Hassan Iqbal animated header" />
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=0891B2&center=true&vCenter=true&width=720&lines=Frontend+Developer+%F0%9F%92%BB;WordPress+%26+CMS+Specialist+%E2%9C%A8;Shopify+Storefront+Developer+%F0%9F%9B%92;React+%26+Next.js+Developer+%E2%9A%A1;GoHighLevel+Funnel+Builder+%F0%9F%9A%80" alt="Animated developer specialties" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=0891B2&center=true&vCenter=true&width=820&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%26+Vue.js+Developer+%E2%9A%A1;Web+%26+App+Developer+%F0%9F%93%B1;UI%2FUX+Focused+Builder+%F0%9F%8E%A8;Modern+Digital+Experiences+%E2%9C%A8" alt="Animated developer specialties" />
 
 I build responsive, accessible, and conversion-focused digital experiences
 with a practical combination of clean frontend engineering and flexible platforms.
@@ -19,29 +19,35 @@ with a practical combination of clean frontend engineering and flexible platform
 
 <img align="right" width="320" src="./code.gif" alt="Developer working across computer screens" />
 
-Frontend and CMS developer focused on turning business requirements and design
-concepts into fast, maintainable, and easy-to-manage websites. My work spans
-React and Next.js applications, WordPress implementations, Shopify storefronts,
-and GoHighLevel landing pages and funnels.
+I'm a **Full-Stack Developer** focused on building complete web and application
+experiences. I work across modern frontend frameworks, including **React and
+Vue**, while paying close attention to interface quality, usability, performance,
+and responsive behavior.
+
+From visual design and UI/UX decisions to frontend implementation and
+application logic, I enjoy transforming ideas into polished, practical digital
+products. My focus is on modern web applications and app experiences rather
+than platform-only development.
 
 I care about:
 
-- Responsive, mobile-first layouts
-- Accessible and semantic interfaces
-- Reusable components and maintainable code
-- Cross-browser consistency
-- Performance and practical usability
+- Modern, expressive, and accessible interfaces
+- Responsive web and app experiences
+- Reusable component architecture
+- Clean and maintainable implementation
+- Strong UI/UX and interaction design
+- Performance across devices and browsers
 
 <br clear="right" />
 
 ## Core Expertise
 
-| Frontend Engineering | CMS Development | E-Commerce | Funnels & Automation |
+| Frontend Engineering | Modern Frameworks | Web & App | UI/UX |
 |:---:|:---:|:---:|:---:|
-| React & Next.js | WordPress | Shopify | GoHighLevel |
-| HTML, CSS & JavaScript | Theme customization | Storefront development | Landing pages |
-| Tailwind CSS & Bootstrap | Content management | Product & collection pages | Lead capture forms |
-| Responsive UI | Website maintenance | Storefront optimization | Workflow automation |
+| React & Next.js | Vue.js | Responsive websites | Interface design |
+| HTML, CSS & JavaScript | Component systems | Application interfaces | Wireframes |
+| Tailwind CSS & Bootstrap | Modern libraries | Cross-device experiences | Prototyping |
+| Accessible UI | Reusable patterns | Interactive products | Design systems |
 
 ## Technology Stack
 
@@ -52,14 +58,18 @@ I care about:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-### Platforms & Applications
+### Design & Development
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![GoHighLevel](https://img.shields.io/badge/GoHighLevel-136EF6?style=flat-square)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-7C3AED?style=flat-square&logo=figma&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-0891B2?style=flat-square&logo=responsive&logoColor=white)
+![Web Apps](https://img.shields.io/badge/Web_Apps-2563EB?style=flat-square&logo=googlechrome&logoColor=white)
+![Mobile Apps](https://img.shields.io/badge/Mobile_Apps-EC4899?style=flat-square&logo=android&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
@@ -72,31 +82,31 @@ I care about:
 
 ### Frontend Development
 
-- Responsive, mobile-first websites and web interfaces
-- Component-based applications with React and Next.js
+- Modern, responsive web interfaces and application dashboards
+- Component-based development with React, Next.js, and Vue.js
 - Semantic HTML, modern CSS, JavaScript, and reusable UI patterns
 - Cross-browser, accessible, and performance-conscious implementations
 
-### WordPress & CMS Development
+### Web & App Development
 
-- Business websites, blogs, and content-driven platforms
-- Theme customization and page-builder layouts
-- CMS configuration and content structure
-- Maintainable editing experiences and ongoing website updates
+- Complete web applications and modern digital products
+- Application interfaces for desktop and mobile experiences
+- Feature implementation and reusable frontend architecture
+- Scalable interfaces that grow with the product
 
-### Shopify & E-Commerce
+### UI/UX Design
 
-- Custom storefront sections and theme customization
-- Product, collection, and conversion-focused landing pages
-- Mobile-friendly shopping experiences
-- Usability and storefront performance improvements
+- User-focused layouts and intuitive navigation
+- Wireframes, prototypes, and visual interface exploration
+- Consistent design systems and reusable components
+- Clear visual hierarchy, typography, and interaction details
 
-### GoHighLevel Solutions
+### Full-Stack Thinking
 
-- Landing pages and sales funnel interfaces
-- Lead capture forms and customer journey layouts
-- CRM setup and workflow automation
-- Integration-oriented solutions for digital businesses
+- Bridging design, frontend experience, and application behavior
+- Connecting interfaces with practical product functionality
+- Building maintainable flows from idea to implementation
+- Developing web and app experiences end to end
 
 ## Portfolio
 
@@ -125,15 +135,16 @@ Explore repositories, experiments, and development work:
 ## Current Focus
 
 - Modern React and Next.js architecture
-- Advanced WordPress customization
-- E-commerce usability and storefront performance
+- Vue.js applications and modern component patterns
+- Modern web and mobile application experiences
+- UI/UX systems, prototyping, and interaction design
 - Accessible, SEO-friendly frontend development
-- GoHighLevel integrations and workflow automation
+- End-to-end full-stack product development
 
 ## Let’s Connect
 
-Open to frontend development, CMS projects, e-commerce websites, and
-collaborative web development opportunities.
+Open to full-stack development, modern web applications, app development,
+UI/UX projects, and collaborative product opportunities.
 
 <div align="center">
 
