@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hassan Iqbal
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Hassan%20Iqbal&fontSize=48&fontAlignY=38&fontColor=FFFFFF&color=0:0891B2,50:2563EB,100:7C3AED&animation=twinkling" alt="Hassan Iqbal animated header" />
 
-### Frontend Developer · CMS Specialist · Shopify Developer
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=0891B2&center=true&vCenter=true&width=720&lines=Frontend+Developer+%F0%9F%92%BB;WordPress+%26+CMS+Specialist+%E2%9C%A8;Shopify+Storefront+Developer+%F0%9F%9B%92;React+%26+Next.js+Developer+%E2%9A%A1;GoHighLevel+Funnel+Builder+%F0%9F%9A%80" alt="Animated developer specialties" />
 
 I build responsive, accessible, and conversion-focused digital experiences
 with a practical combination of clean frontend engineering and flexible platforms.
@@ -17,6 +17,8 @@ with a practical combination of clean frontend engineering and flexible platform
 
 ## About
 
+<img align="right" width="320" src="./code.gif" alt="Developer working across computer screens" />
+
 Frontend and CMS developer focused on turning business requirements and design
 concepts into fast, maintainable, and easy-to-manage websites. My work spans
 React and Next.js applications, WordPress implementations, Shopify storefronts,
@@ -29,6 +31,8 @@ I care about:
 - Reusable components and maintainable code
 - Cross-browser consistency
 - Performance and practical usability
+
+<br clear="right" />
 
 ## Core Expertise
 
@@ -108,11 +112,13 @@ Explore repositories, experiments, and development work:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hassaniqbal-jsx&show_icons=true&theme=transparent&hide_border=true&title_color=0891B2&text_color=64748B&icon_color=0891B2)
-&nbsp;
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hassaniqbal-jsx&layout=compact&theme=transparent&hide_border=true&title_color=0891B2&text_color=64748B)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hassaniqbal-jsx&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&text_color=C4B5FD&icon_color=F472B6&border_radius=12)
+&nbsp;&nbsp;
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hassaniqbal-jsx&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8&text_color=C4B5FD&border_radius=12)
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hassaniqbal-jsx&theme=github-light&hide_border=true&area=true&color=0891B2&line=0891B2)](https://github.com/hassaniqbal-jsx)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hassaniqbal-jsx&theme=tokyonight&hide_border=true&border_radius=12)](https://github.com/hassaniqbal-jsx)
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hassaniqbal-jsx&theme=tokyo-night&hide_border=true&area=true&custom_title=Hassan's%20Coding%20Activity&color=38BDF8&line=F472B6&point=FACC15)](https://github.com/hassaniqbal-jsx)
 
 </div>
 
@@ -137,3 +143,5 @@ collaborative web development opportunities.
 **Clean code · Responsive design · Meaningful digital experiences**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,50:2563EB,100:7C3AED" alt="" />
